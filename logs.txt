@@ -1,0 +1,26 @@
+Cleared logs.
+Exited program. Goodbye!
+Viewed library.
+Exited library submenu.
+Created playlist Anikait.
+Added song to playlist.
+Viewed playlist Anikait.
+Viewed playlists.
+Deleted song from playlist.
+Exited playlist submenu.
+Played playlist.
+Play.
+Next song.
+Next song.
+Previous song.
+Exited play submenu.
+Viewed playlist Workout Boost.
+Exited playlist submenu.
+Next song.
+Next song.
+Next song.
+Next song.
+Exited play submenu.
+Viewed logs.
+Exited program. Goodbye!
+Exited program. Goodbye!
