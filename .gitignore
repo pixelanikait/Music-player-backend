@@ -1,0 +1,29 @@
+#Build artifacts
+
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+#Executable produced by the Makefile
+
+cplayer
+
+#Temporary files
+
+*.log
+*.tmp
+
+#Editor / IDE files
+
+.vscode/
+.idea/
+*.swp
+
+#OS generated files
+
+.DS_Store
+Thumbs.db
